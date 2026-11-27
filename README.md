@@ -33,30 +33,27 @@
   * Controle em Terceira Pessoa (`PlayerController`)
   * Modos de Locomoção (`modoLocomocao`)
   * Sistema de Estamina e Corrida
-* **[Adaptação Visual e Física de Inclinação](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Adaptacao-Visual-e-Fisica-de-Inclinacao)**
+* **[Adaptação Visual e Física de Inclinação](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Adapta%C3%A7%C3%A3o-Visual-e-F%C3%ADsica-de-Inclina%C3%A7%C3%A3o)**
   * Alternância de Modelos (`VisualPlayer`)
   * Algoritmo de Inclinação por Raycast Duplo
-* **[Sistema de Interação](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistema-de-Interacao)**
+* **[Sistema de Interação](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistema-de-intera%C3%A7%C3%A3o)**
   * Classe Base Abstrata (`Interactable`)
   * Seleção por Proximidade (`PlayerInteractor`)
   * Subclasses Concretas
 
 ### 4. Narrativa e Dados
-* **[Sistema de Diálogos e Estrutura JSON](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistema-de-Dialogos-e-Estrutura-JSON)**
+* **[Sistema de Diálogos e Estrutura JSON](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistemas-de-Di%C3%A1logos-e-Estruturas-Json)**
   * Esquema e Validação (`DialogoData`)
   * Controle de Fluxo (`DialogueManager`)
   * Interface de Diálogo (`DialogoUI`)
 
 ### 5. Interface, Atmosfera e Fluxo
-* **[HUD, Prompts e Rastreador de Objetivos](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/HUD-Prompts-e-Rastreador-de-Objetivos)**
+* **[HUD, Prompts e Rastreador de Objetivos](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/HUD,-Prompts-e-Rastreador-de-Objetivos)**
   * Barra de Estamina e Prompt 3D (`UIController`)
   * Rastreador de Marcos (`ObjetivoUI`)
-* **[Sistema de Fotografias e Transições](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistema-de-Fotografias-e-Transicoes)**
-  * Exibição de Fotos e Flash (`FotoUI`)
-  * Transições de Tela (`FadePreto`)
-* **[Pós-Processamento Dinâmico (URP)](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Pos-Processamento-Dinamico-URP)**
+* **[Pós-Processamento Dinâmico (URP)](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/P%C3%B3s%E2%80%90Processamento-Din%C3%A2mico-(URP))**
   * Saturação por Dia (`Saturacao`)
-* **[Gerenciamento de Cenas, Cutscenes e Pausa](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Gerenciamento-de-Cenas-Cutscenes-e-Pausa)**
+* **[Gerenciamento de Cenas, Cutscenes e Pausa](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Gerenciamento-de-Cenas,-Cutscenes-e-Pausa)**
   * Navegação de Menus (`MenuManager`)
   * Cutscenes em Vídeo (`CenaQuadrinho`)
   * Sistema de Pausa (`MenuPausa`)
