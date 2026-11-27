@@ -1,0 +1,68 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Joãozinho",
+      "sprite": "JoaoSprite",
+      "texto": "Moço, você é da emprensa?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "CarlosSerio",
+      "texto": "Sou sim, eu sou fotógrafo. Eu vim cobrir o show.",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Joãozinho",
+      "sprite": "JoaoSprite",
+      "texto": "Caramba, que sortudo! Você vai ver a Charlotte de perto!",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "Carlos Dias",
+      "sprite": "CarlosSerio",
+      "texto": "Você gosta dela?",
+      "proximo": "n5"
+    },
+    {
+        "id": "n5",
+        "personagem": "Joãozinho",
+        "sprite": "JoaoSprite",
+        "texto": "Se eu gosto dela? Eu sou o maior fã! Eu ja decorei o album novo todo, mesmo nem tendo sido lançado ainda!",
+        "proximo": "n6"
+    },
+    {
+        "id": "n6",
+        "personagem": "Joãozinho",
+        "sprite": "JoaoSprite",
+        "texto": "Alias, acho que a sua área, a da emprensa, fica bem ali..!",
+        "proximo": "n7"
+    },
+    {
+        "id": "n7",
+        "personagem": "Joãozinho",
+        "sprite": "JoaoSprite",
+        "texto": "*O rapaz aponta para a área proxima à frente do palco*",
+        "proximo": "n8"
+    },
+    {
+        "id": "n8",
+        "personagem": "Carlos Dias",
+        "sprite": "CarlosSerio",
+        "texto": "Sério? Valeu!",
+        "proximo": "n9"
+    },
+    {
+        "id": "n9",
+        "personagem": "Joãozinho",
+        "sprite": "JoaoSprite",
+        "texto": "De nada! Vai lá, a vista é muito melhor!",
+        "proximo": ""
+    }
+  ]
+}

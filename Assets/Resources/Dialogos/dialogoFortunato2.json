@@ -1,0 +1,96 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "???",
+      "sprite": "IrisSeria",
+      "texto": "Senhor Fortunato, você tem ingerido esses cogumelos? Eles são venenosos!",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Err, não... Que eu lembre! Hehe!",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Err.. Eu acho que encontrei o gnomo.. Ele por acaso cacareja e reflete luz?",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Sim! Você realmente achou ele! Mas.. Você não o trouxe até aqui..?",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Então.. O gnomo era uma galinha com veste refletiva. Acho que o senhor deve estar com algum problema de visão, senhor Fortunato..",
+      "proximo": "n6"
+    },
+    {
+      "id": "n6",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "...",
+      "proximo": "n7"
+    },
+    {
+      "id": "n7",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "O que é uma galinha?",
+      "proximo": "n8"
+    },
+    {
+      "id": "n8",
+      "personagem": "???",
+      "sprite": "IrisFeliz",
+      "texto": "Deixa ele ai, senhor Carlos. Ele não ta bem da cabeça",
+      "proximo": "n9"
+    },
+    {
+      "id": "n9",
+      "personagem": "???",
+      "sprite": "IrisSeria",
+      "texto": "Senhor, você precisa tomar cuidado com as coisas que você ve e consome nesse bosque. Não mande as pessoas procurar galinhas assim!",
+      "proximo": "n10"
+    },
+    {
+      "id": "n10",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Ah, mas eu achei que era um gnomo! Eu não sabia que era uma galinha...",
+      "proximo": "n11"
+    },
+    {
+      "id": "n11",
+      "personagem": "Iris Junqueira",
+      "sprite": "IrisFeliz",
+      "texto": "Ah, eu nem me apresentei, Carlos. Meu nome é Iris Junqueira. Como eu disse, eu sou uma biologa e ouvi dizer que tinha uma praga aqui no bosque.",
+      "proximo": "n12"
+    },
+    {
+      "id": "n12",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosFeliz",
+      "texto": "Ah, entendi. Eu ainda preciso tirar foto de algo.. Quer que eu tire uma foto sua com o bosque, para eu falar dos cogumelos que você estuda?",
+      "proximo": "n13"
+    },
+    {
+      "id": "n13",
+      "personagem": "Iris Junqueira",
+      "sprite": "IrisFeliz",
+      "texto": "Eu adoraria! Vamos lá!",
+      "proximo": ""
+    }
+  ]
+}

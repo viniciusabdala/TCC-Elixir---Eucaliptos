@@ -1,0 +1,89 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Érr.. Tudo bem com o senhor?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "???",
+      "sprite": "fortunatoSprite",
+      "texto": "Tudo sim! Meu dia está melhor do que nunca! Esse pode ser o MELHOR dia de minha vida!",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Que bom meu senhor… eu acho, mas o que te faz tão feliz assim?",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "???",
+      "sprite": "fortunatoSprite",
+      "texto": "Eu capturei um gnomo meu bom senhor! Eu o achei na beira do laguinho do bosque! Esse gnomo é meu maior achado até então!",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "...",
+      "proximo": "n6"
+    },
+    {
+      "id": "n6",
+      "personagem": "???",
+      "sprite": "fortunatoSprite",
+      "texto": "E veja, meu bom jovem, esse é meu graveto especial, banhado a ouro 18 quilates, ele me acompanha desde o começo de minha caminhada pelas ruas dessa cidade. Foi com ele que consegui atrair o gnomo!",
+      "proximo": "n7"
+    },
+    {
+      "id": "n7",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Ah, entendi (segurando a risada)… e o tal gnomo? Onde ele se encontra, seu.. Qual seu nome mesmo, meu guerreiro?",
+      "proximo": "n8"
+    },
+    {
+      "id": "n8",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Meu nome é Fortunato Gomes, meu caro, e o gnomo se encontra bem aqui...",
+      "proximo": "n9"
+    },
+    {
+      "id": "n9",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "...",
+      "proximo": "n10"
+    },
+    {
+      "id": "n10",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Ué, ele estava bem aqui no meu bolso..! Ele deve ter fugido!",
+      "proximo": "n11"
+    },
+    {
+      "id": "n11",
+      "personagem": "Fortunato Gomes",
+      "sprite": "fortunatoSprite",
+      "texto": "Diga, meu bom jovem, você poderia encontrar o gnomo para mim? Ele geralmente gosta de ficar perto de arvores e cogumelos",
+      "proximo": "n12"
+    },
+    {
+      "id": "n12",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Err.. Tabom, eu vou procurar o gnomo para você, senhor Fortunato.",
+      "proximo": ""
+    }
+  ]
+}

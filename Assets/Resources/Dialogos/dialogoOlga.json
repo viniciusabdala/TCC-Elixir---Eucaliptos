@@ -1,0 +1,26 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Olga Pires",
+      "sprite": "olgaSprite",
+      "texto": "Veio fotografar a estátua?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos DIas",
+      "sprite": "carlosSerio",
+      "texto": "Talvez",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Olga Pires",
+      "sprite": "olgaFlor",
+      "texto": "Então deveria ouvir a história algum dia desses!",
+      "proximo": ""
+    }
+  ]
+}

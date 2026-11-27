@@ -18,13 +18,6 @@
     {
       "id": "n3",
       "personagem": "Carlos Dias",
-      "sprite": "carlosSerio",
-      "texto": "Espera, o que esse anjinho ta fazendo..?",
-      "proximo": "n4"
-    },
-    {
-      "id": "n4",
-      "personagem": "Carlos Dias",
       "sprite": "carlosFeliz",
       "texto": "Eu deveria tirar foto disso aqui alguma outra hora.",
       "proximo": ""

@@ -1,0 +1,12 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Árvore",
+      "sprite": "",
+      "texto": "Sem nenhum sagui dentro de mim. Me sinto tão vazia e sozinha agora.",
+      "proximo": ""
+    }
+  ]
+}

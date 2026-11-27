@@ -1,0 +1,33 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Enzo Ferreira",
+      "sprite": "enzosprite",
+      "texto": "Mas o que é você, Jornalista, Fotógrafo?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosConfuso",
+      "texto": "Boa pergunta.",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Enzo Ferreira",
+      "sprite": "enzosprite",
+      "texto": "Tem uma cara de quem gosta de tirar fotos.",
+      "proximo": "n4" 
+    },
+    {
+      "id": "n4",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Deve ser a câmera no meu pescoço.",
+      "proximo": "n5"
+    }
+  ]
+}

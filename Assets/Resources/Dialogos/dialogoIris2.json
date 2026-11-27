@@ -1,0 +1,26 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Iris Junqueira",
+      "sprite": "IrisFeliz",
+      "texto": "E aí, a foto ficou boa?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Ah, claro! Você vai poder ver em algum artigo em alguns dias..",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Iris Junqueira",
+      "sprite": "IrisFeliz",
+      "texto": "Estou ansiosa pra ver!",
+      "proximo": ""
+    }
+  ]
+}

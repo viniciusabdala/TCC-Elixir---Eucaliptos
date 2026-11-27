@@ -1,0 +1,57 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Caio Duarte",
+      "sprite": "caioSprite",
+      "texto": "Eai, já ta cansado de gritar?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Nada po, eu nem to manifestando. Sou apenas um fotógrafo.",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Caio Duarte",
+      "sprite": "caioSprite",
+      "texto": "Oloco! Nossa líder estava querendo umas fotos do movimento, acho que isso ajudaria a levantar a moral do pessoal.",
+      "escolhas": [
+        { "texto": "Onde que ela tá?", "proximo": "n4" },
+        { "texto": "Como essa líder é?", "proximo": "n5" }
+      ]
+    },
+    {
+      "id": "n4",
+      "personagem": "Caio Duarte",
+      "sprite": "caioSprite",
+      "texto": "Ah cara relaxa, ela está bem ali.",
+      "proximo": "n6"
+    },
+    {
+      "id": "n5",
+      "personagem": "Cubo",
+      "sprite": "",
+      "texto": "Cara... você vai saber quando encontrar ela.",
+      "proximo": "n6"
+    },
+    {
+      "id": "n6",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosFeliz",
+      "texto": "Ah, valeu ai, e boa sorte com ela",
+      "proximo": "n7"
+    },
+    {
+      "id": "n7",
+      "personagem": "Caio Duarte",
+      "sprite": "caioSprite",
+      "texto": "Aí tamo junto, fé em Deus e nas criança",
+      "proximo": ""
+    }
+  ]
+}

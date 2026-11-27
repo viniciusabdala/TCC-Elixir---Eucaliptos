@@ -1,0 +1,26 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "",
+      "sprite": "",
+      "texto": "Posteres com uma moça de cabelos roxos, escrito CH4RL0TT3",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Quem será essa jovem nesses posteres?",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Ah, ela deve vir pro festival que vai rolar aqui. É bom eu procurar mais sobre ela alguma hora",
+      "proximo": ""
+    }
+  ]
+}

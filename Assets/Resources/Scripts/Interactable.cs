@@ -5,12 +5,20 @@ public abstract class Interactable : MonoBehaviour
 {
     [SerializeField] private Transform pontoDoPrompt;
 
+    [Header("Disponibilidade por progresso")]
+    [SerializeField] private int progressoMinimo = 0;
+    [SerializeField] private int progressoMaximo = 9999;
+
     private PlayerInteractor interactorAtual;
 
     public Vector3 PosicaoDoPrompt =>
         pontoDoPrompt != null ? pontoDoPrompt.position : transform.position;
 
     protected PlayerInteractor Interactor => interactorAtual;
+
+    public bool Disponivel =>
+        ProgressoManager.Instance == null ||
+        ProgressoManager.Instance.EstaNaFaixa(progressoMinimo, progressoMaximo);
 
     public abstract void Interagir();
 
@@ -19,12 +27,34 @@ public abstract class Interactable : MonoBehaviour
         GetComponent<Collider>().isTrigger = true;
     }
 
+    protected virtual void OnEnable()
+    {
+        if (ProgressoManager.Instance != null)
+        {
+            ProgressoManager.Instance.OnProgressoMudou += AoProgressoMudar;
+        }
+    }
+
+    protected virtual void OnDisable()
+    {
+        if (ProgressoManager.Instance != null)
+        {
+            ProgressoManager.Instance.OnProgressoMudou -= AoProgressoMudar;
+        }
+
+        if (interactorAtual != null)
+        {
+            interactorAtual.Remover(this);
+            interactorAtual = null;
+        }
+    }
+
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out PlayerInteractor interactor))
         {
             interactorAtual = interactor;
-            interactor.Registrar(this);
+            AtualizarRegistro();
         }
     }
 
@@ -37,12 +67,22 @@ public abstract class Interactable : MonoBehaviour
         }
     }
 
-    protected virtual void OnDisable()
+    private void AoProgressoMudar(int novoValor)
     {
-        if (interactorAtual != null)
+        AtualizarRegistro();
+    }
+
+    private void AtualizarRegistro()
+    {
+        if (interactorAtual == null) return;
+
+        if (Disponivel)
+        {
+            interactorAtual.Registrar(this);
+        }
+        else
         {
             interactorAtual.Remover(this);
-            interactorAtual = null;
         }
     }
 }

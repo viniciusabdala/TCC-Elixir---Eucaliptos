@@ -1,0 +1,40 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Clarice Duarte",
+      "sprite": "clariceNeutra",
+      "texto": "Veio visitar?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosFeliz",
+      "texto": "E pra tirar umas fotos também.",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Clarice Duarte",
+      "sprite": "clariceNeutra",
+      "texto": "Entendi, mas que péssima hora, logo quando eu erro a pincelada.",
+      "proximo": "n4" 
+    },
+    {
+      "id": "n4",
+      "personagem": "Carlos Dias",
+      "sprite": "CarlosConfuso",
+      "texto": "Ah, jura? achei que ficou até mais bonito.",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Clarice Duarte",
+      "sprite": "clariceNeutra",
+      "texto": "Hm... agora que você disse, estou começando a achar também.",
+      "proximo": ""
+    }
+  ]
+}

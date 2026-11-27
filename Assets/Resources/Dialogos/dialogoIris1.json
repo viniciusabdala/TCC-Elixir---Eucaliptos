@@ -1,0 +1,33 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Carlos Dias",
+      "sprite": "CarlosSerio",
+      "texto": "Boa tarde. Meu nome é Carlos, eu sou enviado por um jornal, e eu queria saber se você sabe sobre algo estranho que aconteceu por aqui nesse bosque..?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "???",
+      "sprite": "IrisSeria",
+      "texto": "Ah, não.. Eu sou biologa e só vim estudar uns cogumelos daqui de perto, mas se tem alguem que sabe é o velhote doido que vive por aqui. Acho que ele mora naquela cabaninha velha ali",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Carlos Dias",
+      "sprite": "CarlosSerio",
+      "texto": "Ah, entendi. Muito obrigado pela informação!",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "???",
+      "sprite": "IrisFeliz",
+      "texto": "Não há de que!",
+      "proximo": ""
+    }
+  ]
+}

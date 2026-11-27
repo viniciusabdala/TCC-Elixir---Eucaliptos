@@ -1,0 +1,47 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "",
+      "sprite": "",
+      "texto": "Uma galinha vestindo um colete refletivo de gari",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos DIas",
+      "sprite": "carlosSerio",
+      "texto": "...",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "Galinha",
+      "sprite": "",
+      "texto": "Pó!",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Carlos DIas",
+      "sprite": "carlosSerio",
+      "texto": "Isso é o que eu to pensando? Uma galinha vestindo um colete refletivo..? Será que é esse o gnomo que o senhor Fortunato me pediu para procurar?",
+      "proximo": "n6"
+    },
+    {
+      "id": "n6",
+      "personagem": "Galinha",
+      "sprite": "",
+      "texto": "Pó!",
+      "proximo": "n7"
+    },
+    {
+      "id": "n7",
+      "personagem": "Carlos DIas",
+      "sprite": "carlosSerio",
+      "texto": "Eu acho que devo voltar la...",
+      "proximo": ""
+    }
+  ]
+}

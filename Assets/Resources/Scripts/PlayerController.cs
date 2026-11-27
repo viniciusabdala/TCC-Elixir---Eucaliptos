@@ -5,6 +5,9 @@ using UnityEngine.Rendering;
 
 public class PlayerController : MonoBehaviour
 {
+    public Animator playerAnimator;
+    public Animator bikeAnimator;
+
     public InputActionAsset InputActions;
     public CharacterController playerCharacterController;
 
@@ -56,11 +59,29 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         playerMoveAmount = playerMoveAction.ReadValue<Vector2>();
+        DefinirBool("IsWalking", playerMoveAmount.magnitude > 0.1f && podeMover);
 
         Jump();
         Stamina();
         PlayerMoveAndRotate();
         TrocarModo();
+    }
+
+    private Animator AnimadorAtual()
+    {
+        if (bikeAnimator != null && bikeAnimator.gameObject.activeInHierarchy) return bikeAnimator;
+        if (playerAnimator != null && playerAnimator.gameObject.activeInHierarchy) return playerAnimator;
+        return null;
+    }
+
+    private void DefinirBool(string parametro, bool valor)
+    {
+        Animator animador = AnimadorAtual();
+
+        if (animador != null)
+        {
+            animador.SetBool(parametro, valor);
+        }
     }
     private void Jump()
     {
@@ -109,7 +130,7 @@ public class PlayerController : MonoBehaviour
 
         if (modoLocomocao == 0)
         {
-            playerWalkSpeed = 5.0f;
+            playerWalkSpeed = 4.0f;
             playerRotateDampening = 0.1f;
         }
 
@@ -139,11 +160,13 @@ public class PlayerController : MonoBehaviour
             staminaAtual -=25f * Time.deltaTime;
             isSprinting = true;
             tempoSemSprint = 0f;
+            DefinirBool("IsRunning", true);
         }
         else
         {
             sprintMultiplier = 1f;
             isSprinting = false;
+            DefinirBool("IsRunning", false);
             tempoSemSprint += Time.deltaTime;
 
             if (tempoSemSprint >= tempoParaRegenerar && staminaAtual < staminaMaxima)

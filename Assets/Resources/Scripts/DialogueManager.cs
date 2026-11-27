@@ -7,6 +7,9 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private DialogoUI ui;
     [SerializeField] private string nomeProtagonista = "Carlos Dias";
 
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip somClique;
+
     private InputAction interactAction;
     private InputAction moveAction;
 
@@ -14,6 +17,8 @@ public class DialogueManager : MonoBehaviour
     private FalaData falaAtual;
     private PlayerInteractor interactor;
     private PlayerController player;
+
+    private System.Action aoTerminar;
 
     private int escolhaSelecionada;
     private float ultimoEixoY;
@@ -27,7 +32,7 @@ public class DialogueManager : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
     }
 
-    public void Iniciar(TextAsset arquivo, PlayerInteractor quemInteragiu)
+    public void Iniciar(TextAsset arquivo, PlayerInteractor quemInteragiu, System.Action aoTerminarDialogo = null)
     {
         if (EmDialogo) return;
 
@@ -40,6 +45,8 @@ public class DialogueManager : MonoBehaviour
         dialogoAtual = dialogo;
         interactor = quemInteragiu;
         player = interactor.GetComponent<PlayerController>();
+
+        aoTerminar = aoTerminarDialogo;
 
         EmDialogo = true;
         frameDeInicio = Time.frameCount;
@@ -67,6 +74,8 @@ public class DialogueManager : MonoBehaviour
     private void MostrarFala(FalaData fala)
     {
         falaAtual = fala;
+
+        audioSource.PlayOneShot(somClique);
 
         bool ladoEsquerdo = fala.personagem == nomeProtagonista;
         Sprite sprite = string.IsNullOrEmpty(fala.sprite)
@@ -144,5 +153,9 @@ public class DialogueManager : MonoBehaviour
 
         player.podeMover = true;
         interactor.DefinirOcupado(false);
+
+        System.Action callback = aoTerminar;
+        aoTerminar = null;
+        callback?.Invoke();
     }
 }

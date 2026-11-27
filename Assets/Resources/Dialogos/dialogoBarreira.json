@@ -1,0 +1,18 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Deve ser por aqui.",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Consigo ouvir as pessoas."
+    }
+  ]
+}

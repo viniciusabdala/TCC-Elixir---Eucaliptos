@@ -1,0 +1,99 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "Ei! O Que você pensa que tá fazendo?? Não sábia que é falta de respeito tirar foto das pessoas sem permissão?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Perdão, eu só tava tirando algumas fotos do movimento, não sabia que era proibido.",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "Ah, entendi, você é algum tipo de fotógrafo não é? trabalha pro jornal não é? o que você veio fazer aqui? nos vilanizar?",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Não! Eu não vim aqui pra isso, muito pelo contrário, eu vim aqui apenas para cobrir a história de vocês, e mostrar o que acontece por aqui.",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "Entendi... então, já que você é um jornalista, me diga, o que você acha que está acontecendo por aqui?",
+            "escolhas": [
+        { "texto": "Direitos Trabalhistas?", "proximo": "n6" },
+        { "texto": "Pelo meio ambiente?", "proximo": "n7" }
+      ]
+    },
+    {
+      "id": "n6",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "Não exatamente, Jornalista. Essa fábrica já sofreu muitas retaliações dos trabalhadores no passado, mas o que nos trouxe aqui hoje é outra coisa.",
+      "proximo": "n9"
+    },
+    {
+      "id": "n7",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "Exatamente, Jornalista. Essa fábrica está poluindo tudo aqui por perto, os rios, o ar, único lugar que ainda mantém um pouco de vida é o bosque, mas até ele está sendo ameaçado.",
+      "proximo": "n8"
+    },
+    {
+      "id": "n8",
+      "personagem": "Lider (?)",
+      "sprite": "leticiasprite",
+      "texto": "NÃO PODEMOS DEIXAR QUE ISSO ACONTEÇA!",
+      "proximo": "n10"
+    },
+    {
+      "id": "n9",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Então o problema é a poluição...",
+      "proximo": "n7"
+    },
+    {
+      "id": "n10",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Entendo, isso parece muito sério. Talvez eu possa ajudar de alguma forma, afinal, eu sou um jornalista. Pode me dizer o seu nome?",
+      "proximo": "n11"
+    },
+    {
+      "id": "n11",
+      "personagem": "Letícia Magalhães",
+      "sprite": "leticiasprite",
+      "texto": "Claro, meu nome é Letícia, eu sou a lider desse movimento, posso te contar tudo que está acontecendo por aqui, talvez você possa nos ajudar a divulgar a nossa causa.",
+      "proximo": "n12"
+    },
+    {
+      "id": "n12",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Com certeza, Letícia. Farei o possivel para ajudar vocês! Posso tirar uma foto sua para a matéria?",
+      "proximo": "n13"
+    },
+    {
+      "id": "n13",
+      "personagem": "Letícia Magalhães",
+      "sprite": "leticiasprite",
+      "texto": "Se é pela causa, claro que pode.",
+      "proximo": "n14"
+    }
+  ]
+}

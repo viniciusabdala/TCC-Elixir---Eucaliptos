@@ -1,0 +1,179 @@
+{
+  "inicio": "n1",
+  "falas": [
+    {
+      "id": "n1",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Você é artista por acaso?",
+      "proximo": "n2"
+    },
+    {
+      "id": "n2",
+      "personagem": "?",
+      "sprite": "silviasprite",
+      "texto": "A lata me entregou?",
+      "proximo": "n3"
+    },
+    {
+      "id": "n3",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosConfuso",
+      "texto": "Ela e essa arte na parede.",
+      "proximo": "n4"
+    },
+    {
+      "id": "n4",
+      "personagem": "Silvia",
+      "sprite": "silviasprite",
+      "texto": "É, você me pegou. Prazer, Silvia.",
+      "proximo": "n5"
+    },
+    {
+      "id": "n5",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosFeliz",
+      "texto": "Prazer, Carlos.",
+      "proximo": "n6"
+    },
+    {
+      "id": "n6",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Mas, você não é daqui, né?",
+      "proximo": "n7"
+    },
+    {
+      "id": "n7",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Não mesmo, vim aqui a trabalho, tirando algumas fotos, sabe?",
+      "proximo": "n8"
+    },
+    {
+      "id": "n8",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Interessante, Carlos. Eu posso ver?",
+      "proximo": "n9"
+    },
+    {
+      "id": "n9",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Claro.",
+      "proximo": "n10"
+    },
+    {
+      "id": "n10",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "(Carlos entrega a câmera para Silvia.)",
+      "proximo": "n11"
+    },
+    {
+      "id": "n11",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Então você é fotógrafo.",
+      "proximo": "n12"
+    },
+    {
+      "id": "n12",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Não exatamente.",
+      "proximo": "n13"
+    },
+    {
+      "id": "n13",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Ah é, então o que você faz?",
+      "proximo": "n14"
+    },
+    {
+      "id": "n14",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Na editora, eu faço um trabalho administrativo.",
+      "proximo": "n15"
+    },
+    {
+      "id": "n15",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Que desperdício.",
+      "proximo": "n16"
+    },
+    {
+      "id": "n16",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Nossa, obrigado.",
+      "proximo": "n17"
+    },
+    {
+      "id": "n17",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Não tô te xingando.",
+      "proximo": "n18"
+    },
+    {
+      "id": "n18",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSorri",
+      "texto": "...",
+      "proximo": "n19"
+    },
+    {
+      "id": "n19",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Estou falando sério. Essas fotos são muito boas.",
+      "proximo": "n20"
+    },
+    {
+      "id": "n20",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosSerio",
+      "texto": "Você acha?",
+      "proximo": "n21"
+    },
+    {
+      "id": "n21",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Tenho certeza. Você tem talento, Carlos.",
+      "proximo": "n22"
+    },
+    {
+      "id": "n22",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Talente de verdade.",
+      "proximo": "n23"
+    },
+    {
+      "id": "n23",
+      "personagem": "Carlos Dias",
+      "sprite": "carlosTriste",
+      "texto": "...",
+      "proximo": "n24"
+    },
+    {
+      "id": "n24",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasprite",
+      "texto": "Obrigado, Silvia ",
+      "proximo": "n25"
+    },
+    {
+      "id": "n25",
+      "personagem": "Silvia Toledo",
+      "sprite": "silviasorri",
+      "texto": "..."
+    }
+  ]
+}

@@ -3,6 +3,7 @@ using UnityEngine;
 public class TeleporteInteractable : Interactable
 {
     [SerializeField] private Transform destino;
+    [SerializeField] private AvancoProgresso avancoAoUsar;
 
     public override void Interagir()
     {
@@ -19,6 +20,7 @@ public class TeleporteInteractable : Interactable
         jogador.SetPositionAndRotation(destino.position, Quaternion.Euler(0f, destino.eulerAngles.y, 0f));
         controller.enabled = true;
 
+        avancoAoUsar.Aplicar();
         Interactor.Limpar();
     }
 }
