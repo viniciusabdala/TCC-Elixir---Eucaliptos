@@ -20,7 +20,7 @@
   * Modos de Locomoção da Driver
 
 ### 2. Arquitetura e Núcleo
-* **[Arquitetura e Padrões de Projeto](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Arquitetura-e-Padroes-de-Projeto)**
+* **[Arquitetura e Padrões de Projeto](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Arquitetura-e-Padr%C3%B5es-de-Projeto)**
   * Padrões Identificados
   * Inventário Completo dos 21 Scripts
 * **[Sistema de Progresso e Estado](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sistema-de-Progresso-e-Estado)**
