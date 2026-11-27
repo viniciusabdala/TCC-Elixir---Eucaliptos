@@ -29,7 +29,7 @@
   * Ativação Dinâmica (`AtivacaoProgresso`)
 
 ### 3. Jogabilidade e Física
-* **[Movimentação, Estamina e Modos de Locomoção](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Movimentacao-Estamina-e-Modos-de-Locomocao)**
+* **[Movimentação, Estamina e Modos de Locomoção](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Movimenta%C3%A7%C3%A3o,-Estamina-e-Modos-de-Locomo%C3%A7%C3%A3o)**
   * Controle em Terceira Pessoa (`PlayerController`)
   * Modos de Locomoção (`modoLocomocao`)
   * Sistema de Estamina e Corrida
