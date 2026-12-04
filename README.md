@@ -6,11 +6,6 @@
 * **[Página Inicial (Home)](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Home)**
 
 ### 1. O Jogo (Game Design)
-* **[Sobre o Jogo e Narrativa](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Sobre-o-Jogo-e-Narrativa)**
-  * Proposta e Gamificação (Driver)
-  * Ato 1: A Partida
-  * Ato 2: A Cidade (Dias 0 a 4)
-  * Ato 3: A Escolha
 * **[Personagens](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Personagens)**
   * Elenco Principal e Moradores
 * [Direção Visual e Estética](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Dire%C3%A7%C3%A3o-Visual-e-Est%C3%A9tica-%E2%80%90-Eucaliptos)
