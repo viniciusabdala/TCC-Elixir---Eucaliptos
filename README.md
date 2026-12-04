@@ -13,12 +13,12 @@
   * Ato 3: A Escolha
 * **[Personagens](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Personagens)**
   * Elenco Principal e Moradores
-* **[Direção Visual e Estética](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Dire%C3%A7%C3%A3o-Visual-e-Est%C3%A9tica-%E2%80%90-Eucaliptos)
+* [Direção Visual e Estética](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Dire%C3%A7%C3%A3o-Visual-e-Est%C3%A9tica-%E2%80%90-Eucaliptos)
   * Estilo Gráfico
   * Ambientes e Cenários
   * Paleta de Cores
   * Personagens, Veículos e Interface (UI)
-* **[História e Narrativa Eucaliptos](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Hist%C3%B3ria-e-Narrativa-Eucaliptos)
+* [História e Narrativa Eucaliptos](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Hist%C3%B3ria-e-Narrativa-Eucaliptos)
   * Sinopse Principal
   * Cronograma da Jornada (5 Dias)
   * Cenários da Narrativa
